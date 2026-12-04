@@ -2,18 +2,18 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://yucore.ru/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url><loc>https://yucore.ru/promyshlennye-nasosy-iz-kitaya.html</loc><lastmod>2026-11-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://yucore.ru/plk-kontrollery-iz-kitaya.html</loc><lastmod>2026-11-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://yucore.ru/chastotnye-preobrazovateli-iz-kitaya.html</loc><lastmod>2026-11-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://yucore.ru/datchiki-kipia-iz-kitaya.html</loc><lastmod>2026-11-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://yucore.ru/datchiki-kipia-iz-kitaya.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://yucore.ru/gidravlicheskoe-oborudovanie-iz-kitaya.html</loc><lastmod>2026-11-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://yucore.ru/elektrodvigateli-iz-kitaya.html</loc><lastmod>2026-11-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://yucore.ru/shkafy-avtomatiki-iz-kitaya.html</loc><lastmod>2026-11-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://yucore.ru/elektrooborudovanie-iz-kitaya.html</loc><lastmod>2026-11-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://yucore.ru/elektrooborudovanie-iz-kitaya.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://yucore.ru/mro-zapchasti-iz-kitaya.html</loc><lastmod>2026-11-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://yucore.ru/pnevmaticheskoe-oborudovanie-iz-kitaya.html</loc><lastmod>2026-11-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://yucore.ru/komplektuyushchie-dlya-proizvodstva-iz-kitaya.html</loc><lastmod>2026-11-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -23,6 +23,20 @@
   <url><loc>https://yucore.ru/silovye-transformatory-iz-kitaya.html</loc><lastmod>2026-11-19</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://yucore.ru/akkumulyatory-nakopleniya-energii-iz-kitaya.html</loc><lastmod>2026-11-19</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://yucore.ru/kontrollery-zaryada-i-kombaynery-iz-kitaya.html</loc><lastmod>2026-11-19</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://yucore.ru/otvety-na-voprosy-po-promyshlennym-postavkam.html</loc><lastmod>2026-11-19</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://yucore.ru/kak-zakazat-promyshlennye-komponenty-iz-kitaya.html</loc><lastmod>2026-11-19</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://yucore.ru/otvety-na-voprosy-po-promyshlennym-postavkam.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://yucore.ru/kak-zakazat-promyshlennye-komponenty-iz-kitaya.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://yucore.ru/pribory-i-mikrozashchita.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://yucore.ru/izmeriteli-gy900e.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://yucore.ru/izmeriteli-gy900ed.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://yucore.ru/ampermetry-gy900i.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://yucore.ru/voltmetry-gy900u.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://yucore.ru/pribory-gy900ui.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://yucore.ru/kontrollery-temperatury-i-vlazhnosti-serii-t.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://yucore.ru/mikroprotsessornye-ustroystva-zashchity-gy.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://yucore.ru/upravlenie-yacheykoy-gy5.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://yucore.ru/podavlenie-ferrorezonansa-gy-wxl.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://yucore.ru/vybor-prisoedineniya-gy-dx.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://yucore.ru/zashchita-vtorichnoy-tsepi-tt-gy-ctb.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://yucore.ru/besprovodnoe-izmerenie-temperatury-gy-wx.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://yucore.ru/zapros-kp.html</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>
