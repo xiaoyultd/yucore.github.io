@@ -34,7 +34,6 @@ function rfqMessage(form) {
   if (note) lines.push("Примечание: " + note);
   lines.push("");
   lines.push("Summer, summer@yucore.ltd, +86 150 1848 5957");
-  lines.push("https://yucore.ru/");
   return lines.join("\n");
 }
 
