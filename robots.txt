@@ -22,18 +22,23 @@ Allow: /
 
 User-agent: YandexBot
 Allow: /
+Disallow: /index.html
 
 User-agent: Googlebot
 Allow: /
+Disallow: /index.html
 
 User-agent: GoogleOther
 Allow: /
+Disallow: /index.html
 
 User-agent: Bingbot
 Allow: /
+Disallow: /index.html
 
 User-agent: Yandex
 Allow: /
+Disallow: /index.html
 
 User-agent: Applebot
 Allow: /
