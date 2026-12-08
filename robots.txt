@@ -2,6 +2,7 @@ User-agent: *
 Allow: /
 Disallow: /system.html
 Disallow: /system.js
+Disallow: /index.html
 
 # AI search and answer engines may crawl the public catalog and company facts.
 User-agent: OAI-SearchBot
