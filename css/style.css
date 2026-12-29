@@ -2041,17 +2041,17 @@ details.faq summary:hover { color: var(--brass); }
   min-width: 56px;
   min-height: 56px;
   padding: 0;
-  border: 1px solid #128c7e;
+  border: 1px solid #d9d4cb;
   border-radius: 8px;
-  background: #25d366;
-  color: #fff !important;
+  background: #ffffff;
+  color: #25d366 !important;
   text-decoration: none !important;
   box-shadow: 0 8px 22px rgba(20, 22, 24, 0.24);
 }
 .wa-float:hover,
 .wa-float:focus-visible {
-  background: #1ebe5d;
-  color: #fff !important;
+  background: #ffffff;
+  color: #25d366 !important;
   text-decoration: none !important;
 }
 .wa-float:focus-visible {
