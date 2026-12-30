@@ -2075,11 +2075,67 @@ details.faq summary:hover { color: var(--brass); }
   white-space: nowrap;
   border: 0;
 }
-body.has-wa-float .site-footer {
-  padding-bottom: calc(84px + env(safe-area-inset-bottom, 0px));
+/* Floating email control. Same size as the WhatsApp button, stacked 12px above it. */
+.mail-float {
+  position: fixed;
+  right: max(16px, env(safe-area-inset-right, 0px));
+  bottom: calc(max(16px, env(safe-area-inset-bottom, 0px)) + 56px + 12px);
+  z-index: 70;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  min-width: 56px;
+  min-height: 56px;
+  padding: 0;
+  border: 1px solid #d9d4cb;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #1c1e1a !important;
+  text-decoration: none !important;
+  box-shadow: 0 8px 22px rgba(20, 22, 24, 0.24);
+}
+.mail-float:hover,
+.mail-float:focus-visible {
+  background: #ffffff;
+  color: #1c1e1a !important;
+  text-decoration: none !important;
+}
+.mail-float:focus-visible {
+  outline: 2px solid #1c1e1a;
+  outline-offset: 3px;
+}
+.mail-float svg {
+  width: 26px;
+  height: 26px;
+  flex: 0 0 auto;
+  display: block;
+}
+.mail-float-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+body.has-wa-float .site-footer,
+body.has-mail-float .site-footer {
+  padding-bottom: calc(152px + env(safe-area-inset-bottom, 0px));
 }
 @media (min-width: 981px) {
-  body.has-wa-float details.faq summary {
+  body.has-wa-float details.faq summary,
+  body.has-mail-float details.faq summary {
+    padding-right: 64px;
+  }
+  body.has-mail-float .quote-card {
+    padding-right: 80px;
+  }
+  body.has-mail-float details.faq .faq-a {
     padding-right: 64px;
   }
 }
@@ -2089,18 +2145,32 @@ body.has-wa-float .site-footer {
   .sheet { grid-template-columns: minmax(0, 1fr); }
   .sheet-main { min-width: 0; max-width: 100%; }
   .prose .data-table { max-width: 100%; }
-  body:has(#site-nav.is-open) .wa-float {
+  body:has(#site-nav.is-open) .wa-float,
+  body:has(#site-nav.is-open) .mail-float {
     visibility: hidden;
     pointer-events: none;
   }
-  body.has-wa-float form.quote {
+  body.has-wa-float form.quote,
+  body.has-mail-float form.quote {
     padding-right: 68px;
     padding-bottom: 28px;
   }
-  body.has-wa-float .form-layout {
-    padding-bottom: 88px;
+  body.has-wa-float .form-layout,
+  body.has-mail-float .form-layout {
+    padding-bottom: 156px;
   }
-  body.has-wa-float details.faq summary {
+  body.has-wa-float details.faq summary,
+  body.has-mail-float details.faq summary {
+    padding-right: 68px;
+  }
+  body.has-mail-float .home-lede {
+    padding-right: 60px;
+    padding-left: 8px;
+  }
+  body.has-mail-float .home-contact {
+    padding-right: 76px;
+  }
+  body.has-mail-float details.faq .faq-a {
     padding-right: 68px;
   }
 }
@@ -2113,10 +2183,20 @@ body.has-wa-float .site-footer {
     right: max(12px, env(safe-area-inset-right, 0px));
     bottom: max(12px, env(safe-area-inset-bottom, 0px));
   }
-  body.has-wa-float .site-footer {
-    padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px));
+  .mail-float {
+    width: 52px;
+    min-width: 52px;
+    height: 52px;
+    min-height: 52px;
+    right: max(12px, env(safe-area-inset-right, 0px));
+    bottom: calc(max(12px, env(safe-area-inset-bottom, 0px)) + 52px + 12px);
+  }
+  body.has-wa-float .site-footer,
+  body.has-mail-float .site-footer {
+    padding-bottom: calc(140px + env(safe-area-inset-bottom, 0px));
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  .wa-float { box-shadow: 0 4px 12px rgba(20, 22, 24, 0.2); }
+  .wa-float,
+  .mail-float { box-shadow: 0 4px 12px rgba(20, 22, 24, 0.2); }
 }
