@@ -2031,7 +2031,7 @@ details.faq summary:hover { color: var(--brass); }
 .wa-float {
   position: fixed;
   right: max(16px, env(safe-area-inset-right, 0px));
-  bottom: calc(max(16px, env(safe-area-inset-bottom, 0px)) + 28px);
+  bottom: min(370px, max(40px, calc(100dvh - 176px)));
   z-index: 70;
   display: inline-flex;
   align-items: center;
@@ -2064,11 +2064,11 @@ details.faq summary:hover { color: var(--brass); }
   flex: 0 0 auto;
   display: block;
 }
-/* Floating email control. Same size as the WhatsApp button, stacked 12px above it. */
+/* Floating email control. Same size as the WhatsApp button, stacked closer above it. */
 .mail-float-wrap {
   position: fixed;
   right: max(16px, env(safe-area-inset-right, 0px));
-  bottom: calc(max(16px, env(safe-area-inset-bottom, 0px)) + 28px + 56px + 12px);
+  bottom: calc(min(370px, max(40px, calc(100dvh - 176px))) + 48px);
   z-index: 70;
   display: flex;
   align-items: center;
@@ -2162,10 +2162,6 @@ details.faq summary:hover { color: var(--brass); }
   white-space: nowrap;
   border: 0;
 }
-body.has-wa-float .site-footer,
-body.has-mail-float .site-footer {
-  padding-bottom: calc(180px + env(safe-area-inset-bottom, 0px));
-}
 @media (min-width: 981px) {
   body.has-wa-float details.faq summary,
   body.has-mail-float details.faq summary {
@@ -2196,10 +2192,6 @@ body.has-mail-float .site-footer {
     padding-right: 68px;
     padding-bottom: 28px;
   }
-  body.has-wa-float .form-layout,
-  body.has-mail-float .form-layout {
-    padding-bottom: 184px;
-  }
   body.has-wa-float details.faq summary,
   body.has-mail-float details.faq summary {
     padding-right: 68px;
@@ -2222,11 +2214,11 @@ body.has-mail-float .site-footer {
     height: 52px;
     min-height: 52px;
     right: max(12px, env(safe-area-inset-right, 0px));
-    bottom: calc(max(12px, env(safe-area-inset-bottom, 0px)) + 28px);
+    bottom: min(370px, max(40px, calc(100dvh - 176px)));
   }
   .mail-float-wrap {
     right: max(12px, env(safe-area-inset-right, 0px));
-    bottom: calc(max(12px, env(safe-area-inset-bottom, 0px)) + 28px + 52px + 12px);
+    bottom: calc(min(370px, max(40px, calc(100dvh - 176px))) + 48px);
   }
   .mail-float {
     width: 52px;
@@ -2244,9 +2236,5 @@ body.has-mail-float .site-footer {
   .mail-float-copy {
     padding: 0 10px;
     font-size: 0.86rem;
-  }
-  body.has-wa-float .site-footer,
-  body.has-mail-float .site-footer {
-    padding-bottom: calc(168px + env(safe-area-inset-bottom, 0px));
   }
 }
