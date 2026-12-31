@@ -22,7 +22,7 @@
   button.setAttribute("aria-label", "Электронная почта");
   button.setAttribute("aria-expanded", "false");
   button.setAttribute("aria-controls", "mail-float-panel");
-  button.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.25" y="5.25" width="17.5" height="13.5" rx="1.4"/><path d="M4 7.15 12 13.05 20 7.15"/></svg>';
+  button.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="3.25" y="5.25" width="17.5" height="13.5" rx="1.4" stroke="#ffffff" stroke-width="3.6"/><path d="M4 7.15 12 13.05 20 7.15" stroke="#ffffff" stroke-width="3.6"/><rect x="3.25" y="5.25" width="17.5" height="13.5" rx="1.4" stroke="currentColor" stroke-width="1.7"/><path d="M4 7.15 12 13.05 20 7.15" stroke="currentColor" stroke-width="1.7"/></svg>';
 
   var panel = document.createElement("div");
   panel.id = "mail-float-panel";
