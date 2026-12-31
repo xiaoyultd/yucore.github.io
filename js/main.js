@@ -5,20 +5,117 @@
   link.href = "https://wa.me/8615018485957";
   link.rel = "noopener";
   link.setAttribute("aria-label", "Написать в WhatsApp: +86 150 1848 5957");
-  link.innerHTML = '<svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16.01 3C9.39 3 4 8.3 4 14.82c0 2.61.86 5.03 2.32 7.01L4.7 28.3l6.68-1.74A12.1 12.1 0 0 0 16.01 26.6C22.63 26.6 28 21.32 28 14.82 28 8.3 22.63 3 16.01 3zm0 21.78c-1.86 0-3.6-.5-5.1-1.38l-.36-.21-3.96 1.03 1.06-3.85-.24-.4a9.7 9.7 0 0 1-1.5-5.15c0-5.4 4.48-9.8 10.1-9.8s10.1 4.4 10.1 9.8-4.48 9.96-10.1 9.96zm5.54-7.34c-.3-.15-1.8-.88-2.08-.98-.28-.1-.48-.15-.68.15-.2.3-.78.98-.96 1.18-.18.2-.35.22-.65.07-.3-.15-1.27-.46-2.42-1.48-.9-.8-1.5-1.78-1.68-2.08-.18-.3-.02-.46.13-.61.14-.14.3-.35.45-.53.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.68-1.63-.93-2.23-.24-.58-.5-.5-.68-.51h-.58c-.2 0-.53.08-.8.38-.28.3-1.05 1.02-1.05 2.5s1.08 2.9 1.23 3.1c.15.2 2.12 3.23 5.14 4.53 1.92.82 2.67.89 3.63.75.59-.09 1.8-.73 2.05-1.44.25-.7.25-1.31.18-1.44-.08-.12-.28-.2-.58-.35z"/></svg><span class="wa-float-label">WhatsApp</span>';
+  link.innerHTML = '<svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16.01 3C9.39 3 4 8.3 4 14.82c0 2.61.86 5.03 2.32 7.01L4.7 28.3l6.68-1.74A12.1 12.1 0 0 0 16.01 26.6C22.63 26.6 28 21.32 28 14.82 28 8.3 22.63 3 16.01 3zm0 21.78c-1.86 0-3.6-.5-5.1-1.38l-.36-.21-3.96 1.03 1.06-3.85-.24-.4a9.7 9.7 0 0 1-1.5-5.15c0-5.4 4.48-9.8 10.1-9.8s10.1 4.4 10.1 9.8-4.48 9.96-10.1 9.96zm5.54-7.34c-.3-.15-1.8-.88-2.08-.98-.28-.1-.48-.15-.68.15-.2.3-.78.98-.96 1.18-.18.2-.35.22-.65.07-.3-.15-1.27-.46-2.42-1.48-.9-.8-1.5-1.78-1.68-2.08-.18-.3-.02-.46.13-.61.14-.14.3-.35.45-.53.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.68-1.63-.93-2.23-.24-.58-.5-.5-.68-.51h-.58c-.2 0-.53.08-.8.38-.28.3-1.05 1.02-1.05 2.5s1.08 2.9 1.23 3.1c.15.2 2.12 3.23 5.14 4.53 1.92.82 2.67.89 3.63.75.59-.09 1.8-.73 2.05-1.44.25-.7.25-1.31.18-1.44-.08-.12-.28-.2-.58-.35z"/></svg>';
   document.body.appendChild(link);
   document.body.classList.add("has-wa-float");
 })();
 
 (function () {
   if (document.querySelector(".mail-float")) return;
-  var link = document.createElement("a");
-  link.className = "mail-float";
-  link.href = "mailto:summer@yucore.ltd";
-  link.setAttribute("aria-label", "Электронная почта");
-  link.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.25" y="5.25" width="17.5" height="13.5" rx="1.4"/><path d="M4 7.15 12 13.05 20 7.15"/></svg><span class="mail-float-label">Электронная почта</span>';
-  document.body.appendChild(link);
+  var address = "summer@yucore.ltd";
+  var wrap = document.createElement("div");
+  wrap.className = "mail-float-wrap";
+
+  var button = document.createElement("button");
+  button.type = "button";
+  button.className = "mail-float";
+  button.setAttribute("aria-label", "Электронная почта");
+  button.setAttribute("aria-expanded", "false");
+  button.setAttribute("aria-controls", "mail-float-panel");
+  button.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.25" y="5.25" width="17.5" height="13.5" rx="1.4"/><path d="M4 7.15 12 13.05 20 7.15"/></svg>';
+
+  var panel = document.createElement("div");
+  panel.id = "mail-float-panel";
+  panel.className = "mail-float-panel";
+  panel.hidden = true;
+  panel.setAttribute("role", "dialog");
+  panel.setAttribute("aria-label", "Электронная почта");
+  panel.innerHTML = '<span class="mail-float-address">' + address + '</span><button type="button" class="mail-float-copy">Копировать</button><span class="mail-float-status" aria-live="polite"></span>';
+
+  wrap.appendChild(panel);
+  wrap.appendChild(button);
+  document.body.appendChild(wrap);
   document.body.classList.add("has-mail-float");
+
+  var copyBtn = panel.querySelector(".mail-float-copy");
+  var status = panel.querySelector(".mail-float-status");
+  var copyTimer = null;
+
+  function setOpen(open) {
+    panel.hidden = !open;
+    button.setAttribute("aria-expanded", open ? "true" : "false");
+    wrap.classList.toggle("is-open", open);
+    if (!open) {
+      copyBtn.textContent = "Копировать";
+      copyBtn.classList.remove("is-copied");
+      status.textContent = "";
+      if (copyTimer) {
+        clearTimeout(copyTimer);
+        copyTimer = null;
+      }
+    }
+  }
+
+  function showCopied() {
+    copyBtn.textContent = "Скопировано";
+    copyBtn.classList.add("is-copied");
+    status.textContent = "Адрес скопирован";
+    if (copyTimer) clearTimeout(copyTimer);
+    copyTimer = setTimeout(function () {
+      copyBtn.textContent = "Копировать";
+      copyBtn.classList.remove("is-copied");
+      status.textContent = "";
+      copyTimer = null;
+    }, 2000);
+  }
+
+  function fallbackCopy() {
+    var field = document.createElement("textarea");
+    field.value = address;
+    field.setAttribute("readonly", "");
+    field.style.position = "fixed";
+    field.style.left = "-9999px";
+    document.body.appendChild(field);
+    field.select();
+    try { document.execCommand("copy"); } catch (e) {}
+    document.body.removeChild(field);
+    showCopied();
+  }
+
+  button.addEventListener("click", function (event) {
+    event.preventDefault();
+    event.stopPropagation();
+    setOpen(panel.hidden);
+  });
+
+  copyBtn.addEventListener("click", function (event) {
+    event.preventDefault();
+    event.stopPropagation();
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(address).then(showCopied).catch(fallbackCopy);
+    } else {
+      fallbackCopy();
+    }
+  });
+
+  document.addEventListener("click", function (event) {
+    if (!panel.hidden && !wrap.contains(event.target)) setOpen(false);
+  });
+
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape" && !panel.hidden) {
+      setOpen(false);
+      button.focus();
+    }
+  });
+
+  var nav = document.getElementById("site-nav");
+  if (nav && typeof MutationObserver === "function") {
+    var observer = new MutationObserver(function () {
+      if (nav.classList.contains("is-open")) setOpen(false);
+    });
+    observer.observe(nav, { attributes: true, attributeFilter: ["class"] });
+  }
 })();
 
 (function () {
